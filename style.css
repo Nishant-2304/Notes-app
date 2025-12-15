@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap');
+
+
+.btn-grad {background-image: linear-gradient(to right, #FF8008 0%, #FFC837  51%, #FF8008  100%)}
+.btn-grad {
+   margin: 10px;
+   text-align: center;
+   align-items: center;
+   text-transform: uppercase;
+   transition: 0.5s;
+   background-size: 200% auto;
+   color: white;            
+   box-shadow: 0 0 20px #eee;
+   border-radius: 10px;
+   display: block;
+   width: 108px;
+   height: 48px;;
+}
+ .btn-grad:hover {
+   background-position: right center; /* change the direction of the change here */
+   color: #fff;
+   text-decoration: none;
+ }
+
+.search{
+    height: 53px;
+    width: 225px;
+    border-radius: 10px;           
+    box-shadow: 0 0 20px #eee;
+    margin:auto;
+    padding: 15px;
+}
+
+.navbar{
+    color:white;
+    background-color: rgb(32, 32, 32);
+    height: 65px;
+    margin-bottom: 50px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;      
+}
+
+.container{
+    box-shadow: 0 0 35px rgb(131, 236, 250);
+    border-radius: 20px;
+    height: 50%;
+    width: 500px;
+    
+}
+
+.card{
+    margin: auto;
+    margin-bottom: 3%;
+    display: block;
+    height: 80%;
+    width: 95%;
+}
+
+.hprimary{
+    text-align: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-family: 'Playfair Display', serif;
+}
